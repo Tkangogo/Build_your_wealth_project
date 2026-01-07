@@ -1,0 +1,111 @@
+/* About Page Styles */
+
+/* Hero Section */
+.about-hero {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 2rem 1rem 2rem;
+    text-align: center;
+}
+
+/* Intro Split Section */
+.intro-split {
+    display: flex;
+    align-items: center;
+    /* vertically center image + text */
+    gap: 8rem;
+    /* space between image and text */
+    flex-wrap: wrap;
+    /* stack on smaller screens */
+    margin: 0;
+}
+
+/* Image Styling */
+.intro-image img {
+    max-width: 100%;
+    /* scales down on smaller screens */
+    height: auto;
+    /* maintain aspect ratio */
+    border-radius: 10px;
+    /* rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* subtle shadow */
+    flex: 0 0 40%;
+    /* 40% width on larger screens */
+}
+
+/* Text Styling */
+.intro-text {
+    flex: 1;
+    /* take remaining space next to image */
+    min-width: 300px;
+    /* avoid text shrinking too much */
+}
+
+.intro-text h2 {
+    margin-bottom: 1rem;
+}
+
+.intro-text p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+/* Mission & Vision Grid */
+.mission-vision-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.mv-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border-top: 4px solid var(--color-accent);
+}
+
+.mv-card h3 {
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+/* Philosophy Section */
+.philosophy-section {
+    background-color: #f0fdf4;
+    /* Very light green tint */
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .intro-image img {
+        flex: 0 0 50%;
+        /* slightly larger on medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Stack intro image + text vertically */
+    .intro-split {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .intro-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .intro-text {
+        text-align: center;
+        /* optional for mobile */
+    }
+
+    /* Mission & Vision stack */
+    .mission-vision-grid {
+        grid-template-columns: 1fr;
+    }
+}

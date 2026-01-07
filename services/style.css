@@ -1,0 +1,61 @@
+/* Services Page Styles */
+.services-header {
+    background-color: var(--color-bg);
+    padding: 6rem 2rem 3rem;
+    text-align: center;
+}
+
+.service-card-lg {
+    background: white;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 4rem;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--color-border);
+}
+
+.service-img {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+.service-content {
+    padding: 3rem;
+}
+
+.service-list {
+    margin: 1.5rem 0;
+}
+
+.service-list li {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.service-list li i {
+    color: var(--color-accent);
+    margin-right: 1rem;
+}
+
+@media (min-width: 900px) {
+    .service-card-lg {
+        flex-direction: row;
+    }
+
+    .service-img {
+        width: 40%;
+        height: auto;
+    }
+
+    .service-content {
+        width: 60%;
+    }
+
+    .service-card-lg:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+}
